@@ -3,7 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shreyas Jadhav — Web Game Builder & Full Stack Developer</title>
+<title>Shreyas Jadhav — Full-Stack Web Developer</title>
+<meta name="description" content="Responsive websites, full-stack web apps and interactive front-ends. See the live client site and play the demo.">
+<meta property="og:title" content="Shreyas Jadhav — Full-Stack Web Developer">
+<meta property="og:description" content="Live client site, real-time apps and an interactive demo built from scratch.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>🎃</text></svg>">
 <style>
 :root{--bg:#f6f7fb;--bg2:#ffffff;--tx:#12141c;--mu:#5b6275;--ac:#0e9f8e;--ac2:#6d4aff;--bd:#dfe3ee;--gl:rgba(14,159,142,.18);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -78,57 +82,71 @@ h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-1px;margin-bottom:8px}
 footer{text-align:center;color:var(--mu);font-size:.85rem;padding:30px}
 @media(max-width:640px){nav div a{display:none}section{padding:60px 5vw}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.st2{display:inline-block;margin-left:8px;font-size:.68rem;font-weight:600;padding:2px 9px;border-radius:99px;vertical-align:middle;border:1px solid var(--bd);color:var(--mu);background:var(--bg)}
+.st2.live{color:var(--ac);border-color:var(--ac)}
+.card .lk{display:inline-block;margin-top:14px;font-weight:600;color:var(--ac);text-decoration:none}.card .lk:hover{text-decoration:underline}
+nav a.hire{color:#fff;background:linear-gradient(135deg,var(--ac),var(--ac2));padding:7px 16px;border-radius:99px;font-weight:600}
+@media(max-width:640px){nav div a.hire{display:inline-block}}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.feat{border-color:var(--ac);background:linear-gradient(135deg,var(--bg2),color-mix(in srgb,var(--ac) 8%,var(--bg2)))}.feat h3{font-size:1.6rem}
+.st h3{font-size:2.6rem;letter-spacing:-1px}
+.cta{background:linear-gradient(135deg,color-mix(in srgb,var(--ac) 10%,var(--bg2)),color-mix(in srgb,var(--ac2) 10%,var(--bg2)));border-color:color-mix(in srgb,var(--ac) 40%,var(--bd))}
+.cta h2{font-size:clamp(2rem,5vw,3.2rem)}
+.mail{margin-top:16px;color:var(--mu);font-size:.95rem}.mail a{color:var(--tx);font-weight:600}
+footer a{color:var(--mu)}
 </style>
 </head>
 <body>
 <canvas id="bg"></canvas>
-<nav><b>Shreyas<span> Jadhav</span></b><div><a href="#play">Play</a><a href="#work">Work</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Hire me</a><button id="th" aria-label="Toggle theme">◐</button></div></nav>
+<nav><b>Shreyas<span> Jadhav</span></b><div><a href="#work">Work</a><a href="#play">Demo</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#about">About</a><a class="hire" href="#contact">Hire me</a><button id="th" aria-label="Toggle theme">◐</button></div></nav>
 <main>
 <section class="hero">
 <span class="tag"><i></i>Available for Fiverr gigs &amp; collaborations</span>
 <h1>Hi, I’m <span class="g">Shreyas Jadhav</span>.</h1>
 <div class="role">I build <em id="ty"></em></div>
-<p class="lead">19-year-old engineering student at SDMCET who turns ideas into playable browser games and full-stack web applications — from interactive 3D experiences to production-ready websites — fast, and with real attention to feel.</p>
-<div class="btns"><a class="b p" href="#work">See my work</a><a class="b" href="#play">Play the story</a><a class="b" href="#contact">Hire me</a></div>
+<p class="lead">I build responsive websites and full-stack web apps, from a live NGO site to real-time chat, with polished interaction and fast deployment. Browser games are my side project, and they sharpen my front-end work.</p>
+<div class="btns"><a class="b p" href="#work">See my work</a><a class="b" href="#play">Try the demo</a><a class="b" href="#contact">Hire me</a></div>
 <div class="stats">
 <div class="st"><h3 data-n="10">0</h3><p>Projects built</p></div>
 <div class="st"><h3 data-n="5">0</h3><p>Games &amp; prototypes</p></div>
 <div class="st"><h3 data-n="4">0</h3><p>Tech stacks (Web, Python, Rust, 3D)</p></div>
-<div class="st"><h3 data-n="9.4" data-d="1">0</h3><p>SGPA target — discipline matters</p></div>
+<div class="st"><h3 data-n="1">0</h3><p>Live client site (NGO)</p></div>
 </div>
 </section>
 
 <div class="mq"><div id="mq"></div></div>
 
-<section id="play"><h2 class="rv">Play: The Great Pumpkin Run</h2><p class="sub rv">An interactive storybook. Read, choose, and watch the character act it out. 14 scenes, 4 different endings. Built with the same pixel-world engine that runs the background.</p>
-<div class="sb rv"><div class="hud" id="gh"></div><div class="sw"><canvas id="gs"></canvas><span class="loc" id="gl">Sunnyside Island</span><div class="ov" id="ov"><button class="b p" id="pl">▶ Play the story</button></div></div><div id="gt"></div><div class="nxr"><button class="b" id="nx" hidden>Continue ▾</button></div><div id="gc"></div></div></section>
 
 <section id="work">
 <h2 class="rv">Selected work</h2>
-<p class="sub rv">Games, full-stack web apps and AI tools — each built iteratively, from concept to working product.</p>
+<p class="sub rv">Websites, web apps and tools — each built iteratively, from concept to working product.</p>
 <div class="grid">
-<div class="card feat rv"><div class="k">Featured · Fiverr portfolio piece</div><h3>Interactive Story Game</h3><p>A fantasy, easy-going text-choice adventure: read the narrative, pick a path, and a 3D character acts out your choice as you scroll through story beats. Multiple scenes and three completely unique endings, with a motion-first, product-launch style look.</p><div class="chips"><span>Next.js</span><span>React Three Fiber</span><span>GSAP ScrollTrigger</span><span>Zustand</span><span>Sunnyside World assets</span></div></div>
-<div class="card rv"><div class="k">Interactive story · Pixel art</div><h3>The Great Pumpkin Run</h3><p>A 14-scene branching storybook with four endings, where a pixel character acts out every choice. Playable right on this page.</p><div class="chips"><span>Canvas 2D</span><span>JSON story engine</span><span>Sunnyside World art</span></div></div>
+<div class="card feat rv"><div class="k">Featured · Live client site</div><h3>Sakri Foundation Website</h3><p>A complete, production-deployed website for a registered NGO in Dharwad, Karnataka that supports women and children. Features parallax hero, animated impact counters, responsive photo gallery, UPI/bank donation integration, and a contact form — all hand-crafted without frameworks.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Responsive</span><span>Vercel</span></div><div style="margin-top:10px"><a class="b" href="https://ngo-project-phi-lyart.vercel.app/" target="_blank" rel="noopener" style="padding:8px 16px;font-size:.82rem">Visit live site →</a></div></div>
+<div class="card rv"><div class="k">Realtime · Web</div><h3>NexChat</h3><p>Multi-lobby peer-to-peer chat in a single HTML file, with improved NAT traversal and randomized peer IDs for reliable connections.</p><div class="chips"><span>PeerJS</span><span>WebRTC</span><span>HTML/JS</span></div></div>
+<div class="card rv"><div class="k">Tool · Education</div><h3>SGPA Planner</h3><p>A grade planner tailored to SDMCET’s grading system, helping students work out what they need to hit a target SGPA.</p><div class="chips"><span>HTML/JS</span><span>Custom grading logic</span></div></div>
+<div class="card rv"><div class="k">Interactive story · Playable demo</div><h3>The Great Pumpkin Run</h3><p>A 14-scene branching storybook with four endings, where a pixel character acts out every choice. Playable right on this page.</p><a class="lk" href="#play">Play it now ↓</a><div class="chips"><span>Canvas 2D</span><span>JSON story engine</span><span>Sunnyside World art</span></div></div>
+<div class="card rv"><div class="k">Story game · 3D character</div><h3>Interactive Story Game</h3><p>A fantasy, easy-going text-choice adventure: read the narrative, pick a path, and a 3D character acts out your choice as you scroll through story beats. Multiple scenes and three completely unique endings, with a motion-first, product-launch style look.</p><div class="chips"><span>Next.js</span><span>React Three Fiber</span><span>GSAP ScrollTrigger</span><span>Zustand</span><span>Sunnyside World assets</span></div></div>
 <div class="card rv"><div class="k">3D · Browser</div><h3>Zombie Apartment</h3><p>First-person 3D zombie survival in a multi-story building: loud elevator or dark stairwell? Cinematic thriller look with flickering lights, film grain, bloom, momentum movement and Web Audio cues.</p><div class="chips"><span>Three.js</span><span>cannon-es</span><span>FastAPI</span><span>WebSockets</span></div></div>
 <div class="card rv"><div class="k">AI · Productivity</div><h3>MailMind</h3><p>AI Gmail classifier and calendar assistant that sorts threads into Junk / Important / Immediate Action with confidence scores, and extracts events only after you confirm. Grew from a prototype and pitch deck into a fully local, privacy-first desktop spec.</p><div class="chips"><span>Tauri 2</span><span>Rust</span><span>React + TS</span><span>SQLite</span><span>Ollama / Gemma</span><span>Gmail OAuth</span></div></div>
 <div class="card rv"><div class="k">Game · Survival</div><h3>Dead Miles</h3><p>Cozy post-apocalyptic survival game with a silhouette art style, slow resource management and a campfire save system. Prototyped across three iterations, headed to Android.</p><div class="chips"><span>HTML5</span><span>GDevelop</span><span>Android</span></div></div>
-<div class="card rv"><div class="k">Desktop · Pixel art</div><h3>The After</h3><p>A pixel-art overlay where post-apocalyptic survivors walk across the bottom of your screen while you work.</p><div class="chips"><span>Python</span><span>pygame</span><span>pywin32</span></div></div>
 <div class="card rv"><div class="k">AI · Overlay</div><h3>AI Dispatcher</h3><p>A floating overlay that sends your selected text to multiple AI providers at once. Built as a gamified Android / HTML prototype.</p><div class="chips"><span>Overlay UX</span><span>Multi-provider AI</span><span>Android</span></div></div>
-<div class="card rv"><div class="k">Realtime · Web</div><h3>NexChat</h3><p>Multi-lobby peer-to-peer chat in a single HTML file, with improved NAT traversal and randomized peer IDs for reliable connections.</p><div class="chips"><span>PeerJS</span><span>WebRTC</span><span>HTML/JS</span></div></div>
-<div class="card rv"><div class="k">Tool · Education</div><h3>SGPA Planner</h3><p>A grade planner tailored to SDMCET’s grading system, helping students work out what they need to hit a target SGPA.</p><div class="chips"><span>HTML/JS</span><span>Custom grading logic</span></div></div>
-<div class="card rv"><div class="k">Full Stack · NGO</div><h3>Sakri Foundation Website</h3><p>A complete, production-deployed website for a registered NGO in Dharwad, Karnataka that supports women and children. Features parallax hero, animated impact counters, responsive photo gallery, UPI/bank donation integration, and a contact form — all hand-crafted without frameworks.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Responsive</span><span>Vercel</span></div><div style="margin-top:10px"><a class="b" href="https://ngo-project-phi-lyart.vercel.app/" target="_blank" rel="noopener" style="padding:8px 16px;font-size:.82rem">Visit live site →</a></div></div>
+<div class="card rv"><div class="k">Desktop · Pixel art</div><h3>The After</h3><p>A pixel-art overlay where post-apocalyptic survivors walk across the bottom of your screen while you work.</p><div class="chips"><span>Python</span><span>pygame</span><span>pywin32</span></div></div>
 </div>
 </section>
+
+<section id="play"><h2 class="rv">Interactive demo: The Great Pumpkin Run</h2><p class="sub rv">A 14-scene branching story with 4 endings, built with a custom JSON story engine on Canvas 2D. Play it to see how I handle state, animation and responsive interaction in the browser.</p>
+<div class="sb rv"><div class="hud" id="gh"></div><div class="sw"><canvas id="gs"></canvas><span class="loc" id="gl">Sunnyside Island</span><div class="ov" id="ov"><button class="b p" id="pl">▶ Play the story</button></div></div><div id="gt"></div><div class="nxr"><button class="b" id="nx" hidden>Continue ▾</button></div><div id="gc"></div></div></section>
 
 <section id="services">
 <h2 class="rv">What I can build for you</h2>
 <p class="sub rv">Clear scope, fast prototypes, and a build you can actually demo.</p>
 <div class="grid">
-<div class="card rv"><h3>🎮 Browser &amp; mobile games</h3><p>2D and 3D games with Three.js, HTML5 and GDevelop — survival, story and arcade styles, with atmosphere and game feel.</p></div>
-<div class="card rv"><h3>✨ Animated, interactive sites</h3><p>Scroll-driven storytelling, 3D characters and motion-first landing pages that make visitors stay.</p></div>
-<div class="card rv"><h3>🤖 AI-powered tools</h3><p>Email classifiers, multi-model overlays and local-LLM apps that respect user privacy.</p></div>
-<div class="card rv"><h3>🌐 Full-stack websites</h3><p>Responsive, production-ready sites with clean UI, smooth animations, and real deployment — from NGO platforms to developer tools.</p></div>
-<div class="card rv"><h3>🖥️ Desktop utilities</h3><p>Python and Rust desktop apps, overlays and automation scripts for Windows.</p></div>
+<div class="card feat rv"><h3>Full-stack web apps</h3><p>Front end, back end and deployment in one build: tools, dashboards and forms with HTML/JS or React, a Python (FastAPI) back end and Vercel hosting.</p></div>
+<div class="card rv"><h3>Business &amp; NGO websites</h3><p>Responsive, fast, hand-coded sites with clean UI, payment or donation links, contact forms and live deployment.</p></div>
+<div class="card rv"><h3>Interactive front-ends</h3><p>Scroll-driven animation, 3D elements with Three.js and motion-first landing pages that keep visitors on the page.</p></div>
+<div class="card rv"><h3>Real-time features</h3><p>Chat, live sync and multiplayer-style features with WebSockets and WebRTC.</p></div>
+<div class="card rv"><h3>AI-powered tools</h3><p>Classifiers, assistants and multi-model overlays that respect user privacy.</p></div>
+<div class="card rv"><h3>Browser games &amp; interactive stories</h3><p>Choice-driven story games and 2D/3D browser games, delivered as a live link.</p></div>
 </div>
 </section>
 
@@ -141,40 +159,42 @@ footer{text-align:center;color:var(--mu);font-size:.85rem;padding:30px}
 <section id="about">
 <h2 class="rv">About me</h2>
 <div class="grid">
-<div class="card rv"><h3>Who I am</h3><p>I’m Shreyas Jadhav, a 19-year-old engineering student at SDMCET, based in Hubli, Karnataka — building browser games, full-stack websites, and AI tools alongside my degree while aiming for a 9.4+ SGPA.</p></div>
+<div class="card rv"><h3>Who I am</h3><p>I’m Shreyas Jadhav, an engineering student at SDMCET in Hubli, Karnataka. I build responsive websites and full-stack web apps, make browser games on the side, and take freelance projects alongside my degree.</p></div>
 <div class="card rv"><h3>How I work</h3><p>I plan first (architecture, schema, security, benchmarks), then build in phases. I explore local AI, fine-tuning and quantization, and I like clean, demo-ready results.</p></div>
-<div class="card rv"><h3>Off the screen</h3><p>Drone flying, 4x4 cubing, terrariums, home candy-making, a bodyweight training plan, and a deep love for Kannada literature, including DVG’s Mankutimmana Kagga. Curious about physics, biology, economics and cricket.</p></div>
+<div class="card rv"><h3>Off the screen</h3><p>Drone flying, 4x4 cubing, terrariums, home candy-making and Kannada literature, including DVG’s Mankutimmana Kagga.</p></div>
 </div>
 </section>
 
 <section id="contact">
-<div class="cta rv"><h2>Let’s build something people remember.</h2><p class="sub" style="margin:10px auto 0">Got a game, a website, or a product idea? Tell me about it and I’ll reply with a plan.</p>
-<div class="btns"><a class="b p" id="em" href="#contact">Email me</a><a class="b" id="fv" href="#contact">Order on Fiverr</a><a class="b" id="gh" href="#contact">GitHub</a></div></div>
+<div class="cta rv"><h2>Let’s build something people remember.</h2><p class="sub" style="margin:10px auto 0">Got a website, a web app or a product idea? Tell me about it and I’ll reply with a plan.</p>
+<div class="btns"><a class="b p" id="em" href="#contact">Email me</a><a class="b" id="fv" href="#contact" hidden>Order on Fiverr</a><a class="b" id="ghl" href="#contact">GitHub</a></div><p class="mail">Prefer email? <a href="mailto:shreyasjadhavdwd@gmail.com">shreyasjadhavdwd@gmail.com</a></p></div>
 </section>
 </main>
-<footer>© 2026 Shreyas Jadhav · Hubli, Karnataka, India</footer>
+<footer>© 2026 Shreyas Jadhav · Hubli, Karnataka, India · <a href="https://github.com/Shreyass-Jadhav">GitHub</a> · <a href="mailto:shreyasjadhavdwd@gmail.com">Email</a></footer>
 
 <script>
 // Fill in your real links here — buttons stay inert until you do.
-var LINKS={email:"",fiverr:"",github:""};
+var LINKS={email:"shreyasjadhavdwd@gmail.com",fiverr:"",github:"https://github.com/Shreyass-Jadhav"};
 var $=function(s){return document.querySelector(s)};
 if(LINKS.email)$("#em").href="mailto:"+LINKS.email;
-if(LINKS.fiverr)$("#fv").href=LINKS.fiverr;
-if(LINKS.github)$("#gh").href=LINKS.github;
+if(LINKS.fiverr){$("#fv").href=LINKS.fiverr;$("#fv").hidden=false}
+if(LINKS.github)$("#ghl").href=LINKS.github;
+var ST={"The Great Pumpkin Run":["Live","live"],"Sakri Foundation Website":["Live","live"],"Zombie Apartment":["In progress"],"MailMind":["Spec"],"Dead Miles":["Prototype"],"AI Dispatcher":["Prototype"]};
+document.querySelectorAll("#work .card h3").forEach(function(h){var t=ST[h.textContent];if(t){var c=document.createElement("span");c.className="st2 "+(t[1]||"");c.textContent=t[0];h.appendChild(c)}});
 
 // theme toggle
 $("#th").onclick=function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=d?"light":"dark";col()};
 
 // typewriter
-var W=["3D browser games","full-stack web apps","interactive stories","AI-powered tools","things people remember"],wi=0,ci=0,del=false,ty=$("#ty");
+var W=["full-stack web apps","responsive websites","real-time web features","interactive front-ends"],wi=0,ci=0,del=false,ty=$("#ty");
 (function t(){var w=W[wi];ty.textContent=w.slice(0,ci);if(!del&&ci===w.length){del=true;return setTimeout(t,1400)}if(del&&ci===0){del=false;wi=(wi+1)%W.length}ci+=del?-1:1;setTimeout(t,del?35:75)})();
 
 // marquee
-var T=["Three.js","React","Next.js","GSAP","Python","pygame","Rust","Tauri","SQLite","FastAPI","PeerJS","GDevelop","Ollama","Gmail API","Vercel","Responsive Design","CSS3","HTML5"];
+var T=["HTML5","CSS3","JavaScript","React","Next.js","Responsive Design","Vercel","FastAPI","WebSockets","WebRTC","SQLite","Python","Three.js","GSAP","Canvas 2D"];
 $("#mq").innerHTML=T.concat(T).map(function(x){return"<span>◆ "+x+"</span>"}).join("");
 
 // skills
-var S=[["Game development",90],["Full-stack web dev",88],["Web (HTML / JS / React)",85],["Three.js &amp; 3D",75],["Python",80],["AI &amp; LLM tooling",75],["Rust / Tauri",55]];
+var S=[["Full-stack web dev",88],["Web (HTML / JS / React)",85],["Python",80],["Three.js &amp; 3D",75],["AI &amp; LLM tooling",75],["Game development",90],["Rust / Tauri",55]];
 $("#bars").innerHTML=S.map(function(s){return'<div class="bar rv"><div><span>'+s[0]+'</span><span>'+s[1]+'%</span></div><div class="t"><i data-w="'+s[1]+'"></i></div></div>'}).join("");
 
 // reveal, bars, counters
