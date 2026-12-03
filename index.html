@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shreyas Jadhav — Full-Stack Web Developer</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; font-src data:; media-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="index,follow">
 <meta name="description" content="Responsive websites, full-stack web apps and interactive front-ends. See the live client site and play the demo.">
 <meta property="og:title" content="Shreyas Jadhav — Full-Stack Web Developer">
 <meta property="og:description" content="Live client site, real-time apps and an interactive demo built from scratch.">
@@ -94,7 +97,9 @@ nav a.hire{color:#fff;background:linear-gradient(135deg,var(--ac),var(--ac2));pa
 .cta h2{font-size:clamp(2rem,5vw,3.2rem)}
 .mail{margin-top:16px;color:var(--mu);font-size:.95rem}.mail a{color:var(--tx);font-weight:600}
 footer a{color:var(--mu)}
+.bars{display:flex;flex-wrap:wrap;gap:10px;max-width:760px}.chip{padding:9px 16px;border:1px solid var(--bd);border-radius:99px;background:var(--bg2);font-size:.92rem;font-weight:500}
 </style>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <canvas id="bg"></canvas>
@@ -121,7 +126,7 @@ footer a{color:var(--mu)}
 <h2 class="rv">Selected work</h2>
 <p class="sub rv">Websites, web apps and tools — each built iteratively, from concept to working product.</p>
 <div class="grid">
-<div class="card feat rv"><div class="k">Featured · Live client site</div><h3>Sakri Foundation Website</h3><p>A complete, production-deployed website for a registered NGO in Dharwad, Karnataka that supports women and children. Features parallax hero, animated impact counters, responsive photo gallery, UPI/bank donation integration, and a contact form — all hand-crafted without frameworks.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Responsive</span><span>Vercel</span></div><div style="margin-top:10px"><a class="b" href="https://ngo-project-phi-lyart.vercel.app/" target="_blank" rel="noopener" style="padding:8px 16px;font-size:.82rem">Visit live site →</a></div></div>
+<div class="card feat rv"><div class="k">Featured · Live client site</div><h3>Sakri Foundation Website</h3><p>A complete, production-deployed website for a registered NGO in Dharwad, Karnataka that supports women and children. Features parallax hero, animated impact counters, responsive photo gallery, UPI/bank donation integration, and a contact form — all hand-crafted without frameworks.</p><div class="chips"><span>HTML5</span><span>CSS3</span><span>Vanilla JS</span><span>Responsive</span><span>Vercel</span></div><div style="margin-top:10px"><a class="b" href="https://ngo-project-phi-lyart.vercel.app/" target="_blank" rel="noopener noreferrer" style="padding:8px 16px;font-size:.82rem">Visit live site →</a></div></div>
 <div class="card rv"><div class="k">Realtime · Web</div><h3>NexChat</h3><p>Multi-lobby peer-to-peer chat in a single HTML file, with improved NAT traversal and randomized peer IDs for reliable connections.</p><div class="chips"><span>PeerJS</span><span>WebRTC</span><span>HTML/JS</span></div></div>
 <div class="card rv"><div class="k">Tool · Education</div><h3>SGPA Planner</h3><p>A grade planner tailored to SDMCET’s grading system, helping students work out what they need to hit a target SGPA.</p><div class="chips"><span>HTML/JS</span><span>Custom grading logic</span></div></div>
 <div class="card rv"><div class="k">Interactive story · Playable demo</div><h3>The Great Pumpkin Run</h3><p>A 14-scene branching storybook with four endings, where a pixel character acts out every choice. Playable right on this page.</p><a class="lk" href="#play">Play it now ↓</a><div class="chips"><span>Canvas 2D</span><span>JSON story engine</span><span>Sunnyside World art</span></div></div>
@@ -167,18 +172,19 @@ footer a{color:var(--mu)}
 
 <section id="contact">
 <div class="cta rv"><h2>Let’s build something people remember.</h2><p class="sub" style="margin:10px auto 0">Got a website, a web app or a product idea? Tell me about it and I’ll reply with a plan.</p>
-<div class="btns"><a class="b p" id="em" href="#contact">Email me</a><a class="b" id="fv" href="#contact" hidden>Order on Fiverr</a><a class="b" id="ghl" href="#contact">GitHub</a></div><p class="mail">Prefer email? <a href="mailto:shreyasjadhavdwd@gmail.com">shreyasjadhavdwd@gmail.com</a></p></div>
+<div class="btns"><a class="b p" id="em" href="#contact">Email me</a><a class="b" id="fv" href="#contact" hidden>Order on Fiverr</a><a class="b" id="ghl" href="#contact">GitHub</a></div><p class="mail">Prefer email? <a id="mail" href="#contact">Show email address</a></p></div>
 </section>
 </main>
-<footer>© 2026 Shreyas Jadhav · Hubli, Karnataka, India · <a href="https://github.com/Shreyass-Jadhav">GitHub</a> · <a href="mailto:shreyasjadhavdwd@gmail.com">Email</a></footer>
+<footer>© 2026 Shreyas Jadhav · Hubli, Karnataka, India · <a href="https://github.com/Shreyass-Jadhav">GitHub</a> · <a id="fmail" href="#contact">Email</a></footer>
 
 <script>
 // Fill in your real links here — buttons stay inert until you do.
-var LINKS={email:"shreyasjadhavdwd@gmail.com",fiverr:"",github:"https://github.com/Shreyass-Jadhav"};
+var LINKS={email:["shreyasjadhavdwd","gmail.com"].join("@"),fiverr:"",github:"https://github.com/Shreyass-Jadhav"};
 var $=function(s){return document.querySelector(s)};
 if(LINKS.email)$("#em").href="mailto:"+LINKS.email;
 if(LINKS.fiverr){$("#fv").href=LINKS.fiverr;$("#fv").hidden=false}
 if(LINKS.github)$("#ghl").href=LINKS.github;
+$("#mail").href=$("#fmail").href="mailto:"+LINKS.email;$("#mail").textContent=LINKS.email;
 var ST={"The Great Pumpkin Run":["Live","live"],"Sakri Foundation Website":["Live","live"],"Zombie Apartment":["In progress"],"MailMind":["Spec"],"Dead Miles":["Prototype"],"AI Dispatcher":["Prototype"]};
 document.querySelectorAll("#work .card h3").forEach(function(h){var t=ST[h.textContent];if(t){var c=document.createElement("span");c.className="st2 "+(t[1]||"");c.textContent=t[0];h.appendChild(c)}});
 
@@ -194,8 +200,8 @@ var T=["HTML5","CSS3","JavaScript","React","Next.js","Responsive Design","Vercel
 $("#mq").innerHTML=T.concat(T).map(function(x){return"<span>◆ "+x+"</span>"}).join("");
 
 // skills
-var S=[["Full-stack web dev",88],["Web (HTML / JS / React)",85],["Python",80],["Three.js &amp; 3D",75],["AI &amp; LLM tooling",75],["Game development",90],["Rust / Tauri",55]];
-$("#bars").innerHTML=S.map(function(s){return'<div class="bar rv"><div><span>'+s[0]+'</span><span>'+s[1]+'%</span></div><div class="t"><i data-w="'+s[1]+'"></i></div></div>'}).join("");
+var S=["Full-stack web development","HTML / CSS / JavaScript","React &amp; Next.js","Python &amp; FastAPI","Responsive design","Three.js &amp; animation","WebSockets &amp; WebRTC","AI &amp; LLM tooling","Browser game development"];
+$("#bars").innerHTML=S.map(function(s){return'<span class="chip rv">'+s+'</span>'}).join("");
 
 // reveal, bars, counters
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add("on");var i=e.target.querySelector("i[data-w]");if(i)i.style.width=i.dataset.w+"%";io.unobserve(e.target)})},{threshold:.15});
